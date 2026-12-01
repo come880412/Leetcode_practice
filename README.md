@@ -299,6 +299,7 @@ C++ / Python 解題紀錄。分類依據是**解這題需要想到的技巧**，
 > ⚠️ 尚無題目。建議補：902. Numbers At Most N Given Digit Set、2376. Count Special Integers
 
 ### Backtracking
+- `M` [17. Letter Combinations of a Phone Number](https://leetcode.com/problems/letter-combinations-of-a-phone-number/) — [C++](Solution/0017.cpp)
 - `M` [22. Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) — [C++](Solution/0022.cpp) · `open < n` 才能放 `(`，`close < open` 才能放 `)`，兩者都到 n 就收
 - `M` [39. Combination Sum](https://leetcode.com/problems/combination-sum/) — [C++](Solution/0039.cpp)
 - `M` [40. Combination Sum II](https://leetcode.com/problems/combination-sum-ii/) — [C++](Solution/0040.cpp) · 排序後同層跳過重複元素，超過 target 提前 break
