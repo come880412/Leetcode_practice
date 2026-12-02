@@ -211,6 +211,7 @@ C++ / Python 解題紀錄。分類依據是**解這題需要想到的技巧**，
 - `M` [33. Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) — [C++](Solution/0033.cpp) [Python](Solution/0033.py) · 每次判斷哪一半是有序的，再看 target 是否落在那半
 - `M` [34. Find First and Last Position of Element in Sorted Array](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array) — [Python](Solution/0034.py) · `lower_bound(target)` 與 `lower_bound(target+1)-1`
 - `E` [35. Search Insert Position](https://leetcode.com/problems/search-insert-position/) — [Python](Solution/0035.py) · 標準 lower_bound 模板
+- `M` [74. Search a 2D Matrix](https://leetcode.com/problems/search-a-2d-matrix/) — [C++](Solution/0074.cpp)
 - `M` [153. Find Minimum in Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/) — [C++](Solution/0153.cpp) · 未旋轉可直接回傳；否則往無序的那半收斂
 - `E` [704. Binary Search](https://leetcode.com/problems/binary-search/) — [Python](Solution/0704.py) · 基本模板
 - `E` [744. Find Smallest Letter Greater Than Target](https://leetcode.com/problems/find-smallest-letter-greater-than-target/) — [Python](Solution/0744.py) · upper_bound，越界要繞回第一個字母
